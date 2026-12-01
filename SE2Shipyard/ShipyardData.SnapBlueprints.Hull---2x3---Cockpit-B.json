@@ -1,0 +1,47 @@
+{
+  "Format": "SE2SnapModules.Design/1",
+  "Name": "Hull - 2x3 - Cockpit B",
+  "Saved": "2026-10-14T18:01:57.8675847+03:00",
+  "World": "f4ebe5ba5c394f329f2fca263c5e1443",
+  "Blocks": null,
+  "Ports": [
+    {
+      "Kind": "Hull",
+      "Size": "S",
+      "Pos": [
+        1,
+        -36,
+        57
+      ],
+      "Normal": [
+        0,
+        0,
+        1
+      ],
+      "Up": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Kind": "Hull",
+      "Size": "S",
+      "Pos": [
+        1,
+        6,
+        57
+      ],
+      "Normal": [
+        0,
+        0,
+        1
+      ],
+      "Up": [
+        0,
+        -1,
+        0
+      ]
+    }
+  ]
+}

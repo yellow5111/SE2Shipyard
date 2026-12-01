@@ -1,0 +1,49 @@
+{
+  "$Bundles": {
+    "Game2": "4.2.0.125",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.2.0.125"
+  },
+  "$Type": "VRage:Keen.VRage.Library.Filesystem.StorageManagers.ContainerInfo`1<Game2:Keen.Game2.Client.GameSystems.Blueprints.BlueprintMetadata>",
+  "$Value": {
+    "Meta": {
+      "UserInfo": {
+        "DisplayName": {
+          "RawText": "Attachment - 3 Deck - Ring"
+        },
+        "Summary": "",
+        "Tags": [
+          "UGCBlueprintTypeTag"
+        ]
+      },
+      "BaseMetadata": {
+        "Id": null,
+        "Title": "Attachment - 3 Deck - Ring",
+        "Description": "",
+        "Visiblity": "Unlisted",
+        "Tags": [
+          "UGCBlueprintTypeTag"
+        ],
+        "IsSubscribed": false,
+        "VotesUp": 0,
+        "VotesDown": 0,
+        "Rating": 0,
+        "IsOwner": false,
+        "NumSubscriptions": 0,
+        "Size": 0,
+        "OwnerName": null,
+        "CreatedAt": "2026-10-15T18:18:39.7750208+03:00",
+        "UpdatedAt": "2026-10-15T18:18:39.7750208+03:00",
+        "WorkshopURL": null,
+        "PreviewFilePath": "",
+        "Dependencies": null
+      },
+      "GameVersion": 4002000,
+      "GameBuildNumber": 125,
+      "LastEdited": "2026-10-15T18:18:39.7750208+03:00",
+      "BlockCount": 96,
+      "PCU": 288
+    },
+    "AdditionalData": {}
+  }
+}

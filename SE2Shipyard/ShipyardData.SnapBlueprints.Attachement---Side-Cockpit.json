@@ -1,0 +1,47 @@
+{
+  "Format": "SE2SnapModules.Design/1",
+  "Name": "Attachement - Side Cockpit",
+  "Saved": "2026-10-14T18:01:58.812324+03:00",
+  "World": "f4ebe5ba5c394f329f2fca263c5e1443",
+  "Blocks": null,
+  "Ports": [
+    {
+      "Kind": "Plug",
+      "Size": "S",
+      "Pos": [
+        35,
+        -5,
+        147
+      ],
+      "Normal": [
+        -1,
+        0,
+        0
+      ],
+      "Up": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "Kind": "Plug",
+      "Size": "S",
+      "Pos": [
+        35,
+        -5,
+        187
+      ],
+      "Normal": [
+        -1,
+        0,
+        0
+      ],
+      "Up": [
+        0,
+        0,
+        -1
+      ]
+    }
+  ]
+}

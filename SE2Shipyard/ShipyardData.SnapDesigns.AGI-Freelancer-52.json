@@ -1,0 +1,64 @@
+{
+  "Format": "SE2SnapModules.Design/1",
+  "Name": "AGI Freelancer 52",
+  "Saved": "2026-10-14T16:30:07.5028663+03:00",
+  "Ports": [
+    {
+      "Kind": "Hull",
+      "Size": "S",
+      "Pos": [
+        1,
+        7,
+        57
+      ],
+      "Normal": [
+        0,
+        0,
+        1
+      ],
+      "Up": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Kind": "Hull",
+      "Size": "S",
+      "Pos": [
+        -31,
+        -37,
+        57
+      ],
+      "Normal": [
+        0,
+        0,
+        1
+      ],
+      "Up": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Kind": "Hull",
+      "Size": "S",
+      "Pos": [
+        33,
+        -37,
+        57
+      ],
+      "Normal": [
+        0,
+        0,
+        1
+      ],
+      "Up": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}

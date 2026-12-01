@@ -1,0 +1,45 @@
+{
+  "Format": "SE2SnapModules.Design/1",
+  "Name": "Module - Bridge 1",
+  "Saved": "2026-10-07T13:47:01.9527747+03:00",
+  "Ports": [
+    {
+      "Kind": "Hull",
+      "Size": "M",
+      "Pos": [
+        1,
+        21,
+        -89
+      ],
+      "Normal": [
+        0,
+        0,
+        -1
+      ],
+      "Up": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "Kind": "Hull",
+      "Size": "M",
+      "Pos": [
+        1,
+        -19,
+        -89
+      ],
+      "Normal": [
+        0,
+        0,
+        -1
+      ],
+      "Up": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}

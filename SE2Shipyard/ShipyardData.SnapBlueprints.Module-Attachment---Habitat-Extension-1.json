@@ -1,0 +1,45 @@
+{
+  "Format": "SE2SnapModules.Design/1",
+  "Name": "Module Attachment - Habitat Extension 1",
+  "Saved": "2026-10-07T13:47:03.0713545+03:00",
+  "Ports": [
+    {
+      "Kind": "Plug",
+      "Size": "M",
+      "Pos": [
+        1,
+        21,
+        45
+      ],
+      "Normal": [
+        0,
+        0,
+        -1
+      ],
+      "Up": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "Kind": "Plug",
+      "Size": "M",
+      "Pos": [
+        -79,
+        21,
+        45
+      ],
+      "Normal": [
+        0,
+        0,
+        -1
+      ],
+      "Up": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

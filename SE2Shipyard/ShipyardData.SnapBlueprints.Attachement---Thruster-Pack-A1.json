@@ -1,0 +1,47 @@
+{
+  "Format": "SE2SnapModules.Design/1",
+  "Name": "Attachement - Thruster Pack A1",
+  "Saved": "2026-10-14T18:01:59.0610942+03:00",
+  "World": "f4ebe5ba5c394f329f2fca263c5e1443",
+  "Blocks": null,
+  "Ports": [
+    {
+      "Kind": "Plug",
+      "Size": "S",
+      "Pos": [
+        -159,
+        -29,
+        -3
+      ],
+      "Normal": [
+        0,
+        0,
+        1
+      ],
+      "Up": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "Kind": "Plug",
+      "Size": "S",
+      "Pos": [
+        -199,
+        -29,
+        -3
+      ],
+      "Normal": [
+        0,
+        0,
+        1
+      ],
+      "Up": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

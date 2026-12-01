@@ -1,0 +1,471 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>SE2Shipyard</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net9.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cargo..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A1..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A2..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A1..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A2..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Cover..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Ring..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A1..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A2..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Thruster-Cover..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---1-Deck..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---1-to-2-Deck..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---2-Deck..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---2-to-3-Deck..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---3-Deck-A..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---3-Deck-B..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---1-Deck---Thruster-M..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-A..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-B..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-C..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Thruster-L..container-info" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cargo.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cargo.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A1.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A1.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A2.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A2.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A1.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A1.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A2.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A2.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Cover.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Cover.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Ring.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Ring.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A1.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A1.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A2.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A2.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Thruster-Cover.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Thruster-Cover.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---1-Deck.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---1-Deck.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---1-to-2-Deck.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---1-to-2-Deck.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---2-Deck.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---2-Deck.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---2-to-3-Deck.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---2-to-3-Deck.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---3-Deck-A.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---3-Deck-A.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---3-Deck-B.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---3-Deck-B.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---1-Deck---Thruster-M.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---1-Deck---Thruster-M.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-A.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-A.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-B.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-B.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-C.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-C.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Thruster-L.grid.json.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Thruster-L.snapshot.vrb" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cargo.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cargo.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A1.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A1.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A2.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A2.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A1.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A1.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A2.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A2.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Cover.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Cover.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Ring.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Ring.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A1.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A1.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A2.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A2.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Thruster-Cover.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Attachment---3-Deck---Thruster-Cover.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---1-Deck.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---1-Deck.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---1-to-2-Deck.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---1-to-2-Deck.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---2-Deck.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---2-Deck.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---2-to-3-Deck.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---2-to-3-Deck.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---3-Deck-A.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---3-Deck-A.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---3-Deck-B.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull---3-Deck-B.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---1-Deck---Thruster-M.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---1-Deck---Thruster-M.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-A.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-A.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-B.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-B.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-C.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-C.snaps.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Thruster-L.library.json" />
+    <None Remove="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Thruster-L.snaps.json" />
+    <None Remove="ShipyardData.SnapBlueprints.AGI-Freelancer-52.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Attachement---Cargo-2.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Attachement---Cover-A1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Attachement---Hab-3x3.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Attachement---Ring.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Attachement---Side-Cockpit.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Attachement---Thruster-Cover-3x3.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Attachement---Thruster-Pack-3x3.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Attachement---Thruster-Pack-A1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Attachement---Thruster-Pack-A2.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Attachement---Window-Cover-A1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Grid-10-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Grid-11-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Grid-12-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Grid-2-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Grid-3-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Grid-4-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Grid-5-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Grid-6-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Grid-7-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Grid-8-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Grid-9-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Hull---1x3-Thruster.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Hull---1x3.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Hull---2x3---Cockpit-A.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Hull---2x3---Cockpit-B.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Hull---2x3---Cockpit-C.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Hull---2x3-to-1x3.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Hull---2x3.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Hull---3x3-A.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Hull---3x3-B.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Hull---3x3-to-2x3.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module---Bridge-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module---Bridge-2.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module---Habitat--2-Deck-.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module---Habitat.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module---Hangar.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module---Passage.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module---Solar-Ring-Habitat.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module---Thruster.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module-Attachment---Aux-Thruster-Pack.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module-Attachment---Cargo-Pack-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module-Attachment---Cargo-Pack-2.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module-Attachment---Habitat-Extension-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module-Attachment---Habitat-Extension-2.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module-Attachment---Light-Cover.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module-Attachment---Reinforced-Cover-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module-Attachment---Reinforced-Cover-2.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module-Attachment---Thruster-Pack-1.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Module-Attachment---Thruster-Pack-2.json" />
+    <None Remove="ShipyardData.SnapBlueprints.Nova-35.json" />
+    <None Remove="ShipyardData.SnapDesigns.AGI-Freelancer-52.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachement---Cargo-2.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachement---Cover-A1.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachement---Hab-3x3.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachement---Ring.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachement---Side-Cockpit.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachement---Thruster-Cover-3x3.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachement---Thruster-Pack-3x3.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachement---Thruster-Pack-A1.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachement---Thruster-Pack-A2.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachement---Window-Cover-A1.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachment---1-Deck---Cargo.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachment---1-Deck---Cover-A1.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachment---1-Deck---Cover-A2.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachment---1-Deck---Thruster-Pack-A1.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachment---1-Deck---Thruster-Pack-A2.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachment---3-Deck---Cover.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachment---3-Deck---Ring.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachment---3-Deck---Scaffolding-A1.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachment---3-Deck---Scaffolding-A2.json" />
+    <None Remove="ShipyardData.SnapDesigns.Attachment---3-Deck---Thruster-Cover.json" />
+    <None Remove="ShipyardData.SnapDesigns.Grid-10.json" />
+    <None Remove="ShipyardData.SnapDesigns.Grid-11.json" />
+    <None Remove="ShipyardData.SnapDesigns.Grid-12.json" />
+    <None Remove="ShipyardData.SnapDesigns.Grid-2.json" />
+    <None Remove="ShipyardData.SnapDesigns.Grid-3.json" />
+    <None Remove="ShipyardData.SnapDesigns.Grid-4.json" />
+    <None Remove="ShipyardData.SnapDesigns.Grid-5.json" />
+    <None Remove="ShipyardData.SnapDesigns.Grid-6.json" />
+    <None Remove="ShipyardData.SnapDesigns.Grid-7.json" />
+    <None Remove="ShipyardData.SnapDesigns.Grid-9.json" />
+    <None Remove="ShipyardData.SnapDesigns.Grid.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---1-Deck.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---1-to-2-Deck.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---1x3-Thruster.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---1x3.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---2-Deck.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---2-to-3-Deck.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---2x3---Cockpit-A.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---2x3---Cockpit-B.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---2x3---Cockpit-C.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---2x3-to-1x3.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---2x3.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---3-Deck-A.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---3-Deck-B.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---3x3-A.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---3x3-B.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull---3x3-to-2x3.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull-End---1-Deck---Thruster-M.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull-End---2-Deck---Cockpit-A.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull-End---2-Deck---Cockpit-B.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull-End---2-Deck---Cockpit-C.json" />
+    <None Remove="ShipyardData.SnapDesigns.Hull-End---2-Deck---Thruster-L.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module---Bridge-1.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module---Bridge-2.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module---Habitat--2-Deck-.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module---Habitat.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module---Hangar.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module---Passage.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module---Solar-Ring-Habitat.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module---Thruster.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module-Attachment---Aux-Thruster-Pack.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module-Attachment---Cargo-Pack-1.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module-Attachment---Cargo-Pack-2.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module-Attachment---Habitat-Extension-1.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module-Attachment---Habitat-Extension-2.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module-Attachment---Light-Cover.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module-Attachment---Reinforced-Cover-1.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module-Attachment---Reinforced-Cover-2.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module-Attachment---Thruster-Pack-1.json" />
+    <None Remove="ShipyardData.SnapDesigns.Module-Attachment---Thruster-Pack-2.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cargo..container-info" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cargo\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A1..container-info" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cover A1\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A2..container-info" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cover A2\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A1..container-info" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Thruster Pack A1\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A2..container-info" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Thruster Pack A2\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Cover..container-info" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Cover\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Ring..container-info" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Ring\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A1..container-info" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Scaffolding A1\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A2..container-info" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Scaffolding A2\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Thruster-Cover..container-info" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Thruster Cover\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---1-Deck..container-info" LogicalName="ShipyardData/ModuleLibrary\Hull - 1 Deck\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---1-to-2-Deck..container-info" LogicalName="ShipyardData/ModuleLibrary\Hull - 1 to 2 Deck\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---2-Deck..container-info" LogicalName="ShipyardData/ModuleLibrary\Hull - 2 Deck\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---2-to-3-Deck..container-info" LogicalName="ShipyardData/ModuleLibrary\Hull - 2 to 3 Deck\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---3-Deck-A..container-info" LogicalName="ShipyardData/ModuleLibrary\Hull - 3 Deck A\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---3-Deck-B..container-info" LogicalName="ShipyardData/ModuleLibrary\Hull - 3 Deck B\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---1-Deck---Thruster-M..container-info" LogicalName="ShipyardData/ModuleLibrary\Hull End - 1 Deck - Thruster M\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-A..container-info" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit A\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-B..container-info" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit B\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-C..container-info" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit C\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Thruster-L..container-info" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Thruster L\.container-info" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cargo.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cargo\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cargo.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cargo\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A1.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cover A1\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A1.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cover A1\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A2.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cover A2\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A2.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cover A2\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A1.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Thruster Pack A1\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A1.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Thruster Pack A1\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A2.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Thruster Pack A2\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A2.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Thruster Pack A2\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Cover.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Cover\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Cover.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Cover\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Ring.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Ring\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Ring.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Ring\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A1.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Scaffolding A1\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A1.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Scaffolding A1\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A2.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Scaffolding A2\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A2.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Scaffolding A2\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Thruster-Cover.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Thruster Cover\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Thruster-Cover.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Thruster Cover\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---1-Deck.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull - 1 Deck\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---1-Deck.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull - 1 Deck\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---1-to-2-Deck.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull - 1 to 2 Deck\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---1-to-2-Deck.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull - 1 to 2 Deck\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---2-Deck.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull - 2 Deck\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---2-Deck.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull - 2 Deck\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---2-to-3-Deck.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull - 2 to 3 Deck\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---2-to-3-Deck.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull - 2 to 3 Deck\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---3-Deck-A.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull - 3 Deck A\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---3-Deck-A.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull - 3 Deck A\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---3-Deck-B.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull - 3 Deck B\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---3-Deck-B.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull - 3 Deck B\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---1-Deck---Thruster-M.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull End - 1 Deck - Thruster M\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---1-Deck---Thruster-M.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull End - 1 Deck - Thruster M\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-A.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit A\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-A.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit A\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-B.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit B\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-B.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit B\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-C.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit C\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-C.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit C\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Thruster-L.grid.json.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Thruster L\grid.json.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Thruster-L.snapshot.vrb" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Thruster L\snapshot.vrb" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cargo.library.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cargo\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cargo.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cargo\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A1.library.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cover A1\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A1.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cover A1\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A2.library.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cover A2\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Cover-A2.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Cover A2\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A1.library.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Thruster Pack A1\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A1.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Thruster Pack A1\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A2.library.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Thruster Pack A2\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---1-Deck---Thruster-Pack-A2.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 1 Deck - Thruster Pack A2\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Cover.library.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Cover\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Cover.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Cover\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Ring.library.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Ring\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Ring.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Ring\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A1.library.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Scaffolding A1\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A1.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Scaffolding A1\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A2.library.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Scaffolding A2\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Scaffolding-A2.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Scaffolding A2\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Thruster-Cover.library.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Thruster Cover\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Attachment---3-Deck---Thruster-Cover.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Attachment - 3 Deck - Thruster Cover\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---1-Deck.library.json" LogicalName="ShipyardData/ModuleLibrary\Hull - 1 Deck\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---1-Deck.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Hull - 1 Deck\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---1-to-2-Deck.library.json" LogicalName="ShipyardData/ModuleLibrary\Hull - 1 to 2 Deck\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---1-to-2-Deck.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Hull - 1 to 2 Deck\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---2-Deck.library.json" LogicalName="ShipyardData/ModuleLibrary\Hull - 2 Deck\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---2-Deck.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Hull - 2 Deck\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---2-to-3-Deck.library.json" LogicalName="ShipyardData/ModuleLibrary\Hull - 2 to 3 Deck\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---2-to-3-Deck.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Hull - 2 to 3 Deck\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---3-Deck-A.library.json" LogicalName="ShipyardData/ModuleLibrary\Hull - 3 Deck A\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---3-Deck-A.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Hull - 3 Deck A\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---3-Deck-B.library.json" LogicalName="ShipyardData/ModuleLibrary\Hull - 3 Deck B\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull---3-Deck-B.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Hull - 3 Deck B\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---1-Deck---Thruster-M.library.json" LogicalName="ShipyardData/ModuleLibrary\Hull End - 1 Deck - Thruster M\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---1-Deck---Thruster-M.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Hull End - 1 Deck - Thruster M\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-A.library.json" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit A\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-A.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit A\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-B.library.json" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit B\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-B.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit B\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-C.library.json" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit C\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Cockpit-C.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Cockpit C\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Thruster-L.library.json" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Thruster L\library.json" />
+    <EmbeddedResource Include="ShipyardData.ModuleLibrary.Hull-End---2-Deck---Thruster-L.snaps.json" LogicalName="ShipyardData/ModuleLibrary\Hull End - 2 Deck - Thruster L\snaps.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.AGI-Freelancer-52.json" LogicalName="ShipyardData/SnapBlueprints\AGI Freelancer 52.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Attachement---Cargo-2.json" LogicalName="ShipyardData/SnapBlueprints\Attachement - Cargo 2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Attachement---Cover-A1.json" LogicalName="ShipyardData/SnapBlueprints\Attachement - Cover A1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Attachement---Hab-3x3.json" LogicalName="ShipyardData/SnapBlueprints\Attachement - Hab 3x3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Attachement---Ring.json" LogicalName="ShipyardData/SnapBlueprints\Attachement - Ring.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Attachement---Side-Cockpit.json" LogicalName="ShipyardData/SnapBlueprints\Attachement - Side Cockpit.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Attachement---Thruster-Cover-3x3.json" LogicalName="ShipyardData/SnapBlueprints\Attachement - Thruster Cover 3x3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Attachement---Thruster-Pack-3x3.json" LogicalName="ShipyardData/SnapBlueprints\Attachement - Thruster Pack 3x3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Attachement---Thruster-Pack-A1.json" LogicalName="ShipyardData/SnapBlueprints\Attachement - Thruster Pack A1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Attachement---Thruster-Pack-A2.json" LogicalName="ShipyardData/SnapBlueprints\Attachement - Thruster Pack A2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Attachement---Window-Cover-A1.json" LogicalName="ShipyardData/SnapBlueprints\Attachement - Window Cover A1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Grid-10-1.json" LogicalName="ShipyardData/SnapBlueprints\Grid 10 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Grid-11-1.json" LogicalName="ShipyardData/SnapBlueprints\Grid 11 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Grid-12-1.json" LogicalName="ShipyardData/SnapBlueprints\Grid 12 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Grid-2-1.json" LogicalName="ShipyardData/SnapBlueprints\Grid 2 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Grid-3-1.json" LogicalName="ShipyardData/SnapBlueprints\Grid 3 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Grid-4-1.json" LogicalName="ShipyardData/SnapBlueprints\Grid 4 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Grid-5-1.json" LogicalName="ShipyardData/SnapBlueprints\Grid 5 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Grid-6-1.json" LogicalName="ShipyardData/SnapBlueprints\Grid 6 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Grid-7-1.json" LogicalName="ShipyardData/SnapBlueprints\Grid 7 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Grid-8-1.json" LogicalName="ShipyardData/SnapBlueprints\Grid 8 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Grid-9-1.json" LogicalName="ShipyardData/SnapBlueprints\Grid 9 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Hull---1x3-Thruster.json" LogicalName="ShipyardData/SnapBlueprints\Hull - 1x3 Thruster.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Hull---1x3.json" LogicalName="ShipyardData/SnapBlueprints\Hull - 1x3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Hull---2x3---Cockpit-A.json" LogicalName="ShipyardData/SnapBlueprints\Hull - 2x3 - Cockpit A.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Hull---2x3---Cockpit-B.json" LogicalName="ShipyardData/SnapBlueprints\Hull - 2x3 - Cockpit B.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Hull---2x3---Cockpit-C.json" LogicalName="ShipyardData/SnapBlueprints\Hull - 2x3 - Cockpit C.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Hull---2x3-to-1x3.json" LogicalName="ShipyardData/SnapBlueprints\Hull - 2x3 to 1x3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Hull---2x3.json" LogicalName="ShipyardData/SnapBlueprints\Hull - 2x3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Hull---3x3-A.json" LogicalName="ShipyardData/SnapBlueprints\Hull - 3x3 A.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Hull---3x3-B.json" LogicalName="ShipyardData/SnapBlueprints\Hull - 3x3 B.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Hull---3x3-to-2x3.json" LogicalName="ShipyardData/SnapBlueprints\Hull - 3x3 to 2x3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module---Bridge-1.json" LogicalName="ShipyardData/SnapBlueprints\Module - Bridge 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module---Bridge-2.json" LogicalName="ShipyardData/SnapBlueprints\Module - Bridge 2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module---Habitat--2-Deck-.json" LogicalName="ShipyardData/SnapBlueprints\Module - Habitat (2-Deck).json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module---Habitat.json" LogicalName="ShipyardData/SnapBlueprints\Module - Habitat.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module---Hangar.json" LogicalName="ShipyardData/SnapBlueprints\Module - Hangar.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module---Passage.json" LogicalName="ShipyardData/SnapBlueprints\Module - Passage.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module---Solar-Ring-Habitat.json" LogicalName="ShipyardData/SnapBlueprints\Module - Solar Ring Habitat.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module---Thruster.json" LogicalName="ShipyardData/SnapBlueprints\Module - Thruster.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module-Attachment---Aux-Thruster-Pack.json" LogicalName="ShipyardData/SnapBlueprints\Module Attachment - Aux Thruster Pack.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module-Attachment---Cargo-Pack-1.json" LogicalName="ShipyardData/SnapBlueprints\Module Attachment - Cargo Pack 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module-Attachment---Cargo-Pack-2.json" LogicalName="ShipyardData/SnapBlueprints\Module Attachment - Cargo Pack 2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module-Attachment---Habitat-Extension-1.json" LogicalName="ShipyardData/SnapBlueprints\Module Attachment - Habitat Extension 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module-Attachment---Habitat-Extension-2.json" LogicalName="ShipyardData/SnapBlueprints\Module Attachment - Habitat Extension 2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module-Attachment---Light-Cover.json" LogicalName="ShipyardData/SnapBlueprints\Module Attachment - Light Cover.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module-Attachment---Reinforced-Cover-1.json" LogicalName="ShipyardData/SnapBlueprints\Module Attachment - Reinforced Cover 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module-Attachment---Reinforced-Cover-2.json" LogicalName="ShipyardData/SnapBlueprints\Module Attachment - Reinforced Cover 2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module-Attachment---Thruster-Pack-1.json" LogicalName="ShipyardData/SnapBlueprints\Module Attachment - Thruster Pack 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Module-Attachment---Thruster-Pack-2.json" LogicalName="ShipyardData/SnapBlueprints\Module Attachment - Thruster Pack 2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapBlueprints.Nova-35.json" LogicalName="ShipyardData/SnapBlueprints\Nova 35.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.AGI-Freelancer-52.json" LogicalName="ShipyardData/SnapDesigns\AGI Freelancer 52.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachement---Cargo-2.json" LogicalName="ShipyardData/SnapDesigns\Attachement - Cargo 2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachement---Cover-A1.json" LogicalName="ShipyardData/SnapDesigns\Attachement - Cover A1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachement---Hab-3x3.json" LogicalName="ShipyardData/SnapDesigns\Attachement - Hab 3x3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachement---Ring.json" LogicalName="ShipyardData/SnapDesigns\Attachement - Ring.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachement---Side-Cockpit.json" LogicalName="ShipyardData/SnapDesigns\Attachement - Side Cockpit.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachement---Thruster-Cover-3x3.json" LogicalName="ShipyardData/SnapDesigns\Attachement - Thruster Cover 3x3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachement---Thruster-Pack-3x3.json" LogicalName="ShipyardData/SnapDesigns\Attachement - Thruster Pack 3x3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachement---Thruster-Pack-A1.json" LogicalName="ShipyardData/SnapDesigns\Attachement - Thruster Pack A1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachement---Thruster-Pack-A2.json" LogicalName="ShipyardData/SnapDesigns\Attachement - Thruster Pack A2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachement---Window-Cover-A1.json" LogicalName="ShipyardData/SnapDesigns\Attachement - Window Cover A1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachment---1-Deck---Cargo.json" LogicalName="ShipyardData/SnapDesigns\Attachment - 1 Deck - Cargo.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachment---1-Deck---Cover-A1.json" LogicalName="ShipyardData/SnapDesigns\Attachment - 1 Deck - Cover A1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachment---1-Deck---Cover-A2.json" LogicalName="ShipyardData/SnapDesigns\Attachment - 1 Deck - Cover A2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachment---1-Deck---Thruster-Pack-A1.json" LogicalName="ShipyardData/SnapDesigns\Attachment - 1 Deck - Thruster Pack A1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachment---1-Deck---Thruster-Pack-A2.json" LogicalName="ShipyardData/SnapDesigns\Attachment - 1 Deck - Thruster Pack A2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachment---3-Deck---Cover.json" LogicalName="ShipyardData/SnapDesigns\Attachment - 3 Deck - Cover.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachment---3-Deck---Ring.json" LogicalName="ShipyardData/SnapDesigns\Attachment - 3 Deck - Ring.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachment---3-Deck---Scaffolding-A1.json" LogicalName="ShipyardData/SnapDesigns\Attachment - 3 Deck - Scaffolding A1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachment---3-Deck---Scaffolding-A2.json" LogicalName="ShipyardData/SnapDesigns\Attachment - 3 Deck - Scaffolding A2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Attachment---3-Deck---Thruster-Cover.json" LogicalName="ShipyardData/SnapDesigns\Attachment - 3 Deck - Thruster Cover.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Grid-10.json" LogicalName="ShipyardData/SnapDesigns\Grid 10.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Grid-11.json" LogicalName="ShipyardData/SnapDesigns\Grid 11.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Grid-12.json" LogicalName="ShipyardData/SnapDesigns\Grid 12.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Grid-2.json" LogicalName="ShipyardData/SnapDesigns\Grid 2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Grid-3.json" LogicalName="ShipyardData/SnapDesigns\Grid 3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Grid-4.json" LogicalName="ShipyardData/SnapDesigns\Grid 4.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Grid-5.json" LogicalName="ShipyardData/SnapDesigns\Grid 5.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Grid-6.json" LogicalName="ShipyardData/SnapDesigns\Grid 6.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Grid-7.json" LogicalName="ShipyardData/SnapDesigns\Grid 7.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Grid-9.json" LogicalName="ShipyardData/SnapDesigns\Grid 9.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Grid.json" LogicalName="ShipyardData/SnapDesigns\Grid.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---1-Deck.json" LogicalName="ShipyardData/SnapDesigns\Hull - 1 Deck.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---1-to-2-Deck.json" LogicalName="ShipyardData/SnapDesigns\Hull - 1 to 2 Deck.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---1x3-Thruster.json" LogicalName="ShipyardData/SnapDesigns\Hull - 1x3 Thruster.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---1x3.json" LogicalName="ShipyardData/SnapDesigns\Hull - 1x3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---2-Deck.json" LogicalName="ShipyardData/SnapDesigns\Hull - 2 Deck.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---2-to-3-Deck.json" LogicalName="ShipyardData/SnapDesigns\Hull - 2 to 3 Deck.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---2x3---Cockpit-A.json" LogicalName="ShipyardData/SnapDesigns\Hull - 2x3 - Cockpit A.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---2x3---Cockpit-B.json" LogicalName="ShipyardData/SnapDesigns\Hull - 2x3 - Cockpit B.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---2x3---Cockpit-C.json" LogicalName="ShipyardData/SnapDesigns\Hull - 2x3 - Cockpit C.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---2x3-to-1x3.json" LogicalName="ShipyardData/SnapDesigns\Hull - 2x3 to 1x3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---2x3.json" LogicalName="ShipyardData/SnapDesigns\Hull - 2x3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---3-Deck-A.json" LogicalName="ShipyardData/SnapDesigns\Hull - 3 Deck A.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---3-Deck-B.json" LogicalName="ShipyardData/SnapDesigns\Hull - 3 Deck B.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---3x3-A.json" LogicalName="ShipyardData/SnapDesigns\Hull - 3x3 A.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---3x3-B.json" LogicalName="ShipyardData/SnapDesigns\Hull - 3x3 B.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull---3x3-to-2x3.json" LogicalName="ShipyardData/SnapDesigns\Hull - 3x3 to 2x3.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull-End---1-Deck---Thruster-M.json" LogicalName="ShipyardData/SnapDesigns\Hull End - 1 Deck - Thruster M.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull-End---2-Deck---Cockpit-A.json" LogicalName="ShipyardData/SnapDesigns\Hull End - 2 Deck - Cockpit A.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull-End---2-Deck---Cockpit-B.json" LogicalName="ShipyardData/SnapDesigns\Hull End - 2 Deck - Cockpit B.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull-End---2-Deck---Cockpit-C.json" LogicalName="ShipyardData/SnapDesigns\Hull End - 2 Deck - Cockpit C.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Hull-End---2-Deck---Thruster-L.json" LogicalName="ShipyardData/SnapDesigns\Hull End - 2 Deck - Thruster L.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module---Bridge-1.json" LogicalName="ShipyardData/SnapDesigns\Module - Bridge 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module---Bridge-2.json" LogicalName="ShipyardData/SnapDesigns\Module - Bridge 2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module---Habitat--2-Deck-.json" LogicalName="ShipyardData/SnapDesigns\Module - Habitat (2-Deck).json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module---Habitat.json" LogicalName="ShipyardData/SnapDesigns\Module - Habitat.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module---Hangar.json" LogicalName="ShipyardData/SnapDesigns\Module - Hangar.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module---Passage.json" LogicalName="ShipyardData/SnapDesigns\Module - Passage.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module---Solar-Ring-Habitat.json" LogicalName="ShipyardData/SnapDesigns\Module - Solar Ring Habitat.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module---Thruster.json" LogicalName="ShipyardData/SnapDesigns\Module - Thruster.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module-Attachment---Aux-Thruster-Pack.json" LogicalName="ShipyardData/SnapDesigns\Module Attachment - Aux Thruster Pack.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module-Attachment---Cargo-Pack-1.json" LogicalName="ShipyardData/SnapDesigns\Module Attachment - Cargo Pack 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module-Attachment---Cargo-Pack-2.json" LogicalName="ShipyardData/SnapDesigns\Module Attachment - Cargo Pack 2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module-Attachment---Habitat-Extension-1.json" LogicalName="ShipyardData/SnapDesigns\Module Attachment - Habitat Extension 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module-Attachment---Habitat-Extension-2.json" LogicalName="ShipyardData/SnapDesigns\Module Attachment - Habitat Extension 2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module-Attachment---Light-Cover.json" LogicalName="ShipyardData/SnapDesigns\Module Attachment - Light Cover.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module-Attachment---Reinforced-Cover-1.json" LogicalName="ShipyardData/SnapDesigns\Module Attachment - Reinforced Cover 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module-Attachment---Reinforced-Cover-2.json" LogicalName="ShipyardData/SnapDesigns\Module Attachment - Reinforced Cover 2.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module-Attachment---Thruster-Pack-1.json" LogicalName="ShipyardData/SnapDesigns\Module Attachment - Thruster Pack 1.json" />
+    <EmbeddedResource Include="ShipyardData.SnapDesigns.Module-Attachment---Thruster-Pack-2.json" LogicalName="ShipyardData/SnapDesigns\Module Attachment - Thruster Pack 2.json" />
+  </ItemGroup>
+</Project>

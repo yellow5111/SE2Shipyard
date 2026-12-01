@@ -1,0 +1,45 @@
+{
+  "Format": "SE2SnapModules.Design/1",
+  "Name": "Module Attachment - Cargo Pack 2",
+  "Saved": "2026-10-07T11:23:24.8922057+03:00",
+  "Ports": [
+    {
+      "Kind": "Plug",
+      "Size": "M",
+      "Pos": [
+        41,
+        1,
+        -61
+      ],
+      "Normal": [
+        0,
+        0,
+        -1
+      ],
+      "Up": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "Kind": "Plug",
+      "Size": "M",
+      "Pos": [
+        -39,
+        1,
+        -61
+      ],
+      "Normal": [
+        0,
+        0,
+        -1
+      ],
+      "Up": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
