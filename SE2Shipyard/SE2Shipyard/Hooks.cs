@@ -104,7 +104,7 @@ internal static class Hooks
 		}, SnapModules);
 		ModuleRemoval = Feature.Define("Module removal", (Feature f) =>
 		{
-			f.Prefix(typeof(BlockPlacerNetworkStories), "DeleteBlocksInVolumeImpl", typeof(Hooks), "DeleteImplPrefix");
+			f.Prefix(typeof(BlockPlacerNetworkStories), "DeleteBlockImpl", typeof(Hooks), "DeleteBlockPrefix");
 			f.Prefix(typeof(BlockOctreeComponent), "SplitDisconnectedBlocks", typeof(Hooks), "SplitPrefix");
 			FieldInfo fieldInfo = f.NeedField(typeof(BlockOctreeComponent), "_grid");
 			if (fieldInfo != null)
@@ -310,16 +310,15 @@ internal static class Hooks
 		}
 	}
 
-	public static bool DeleteImplPrefix(ReplicationEventContext context, Entity targetEntity, ref BlockPlacerNetworkStories.DeletionResult? __result)
+	public static void DeleteBlockPrefix(ReplicationEventContext context, BlockPlacementTarget target)
 	{
 		try
 		{
-			return Builder.ServerDelete(context, targetEntity, ref __result);
+			Builder.HoldBeforeDelete(context, target);
 		}
 		catch (Exception e)
 		{
-			Fail("DeleteBlocksInVolumeImpl hook", e);
-			return true;
+			Fail("DeleteBlockImpl hook", e);
 		}
 	}
 

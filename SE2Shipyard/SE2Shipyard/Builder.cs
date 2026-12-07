@@ -12,8 +12,7 @@ using Keen.Game2.Client.GameSystems.PlayerControl.Helpers;
 using Keen.Game2.Simulation.GameSystems.BlockPlacement;
 using Keen.Game2.Simulation.GameSystems.Blueprints;
 using Keen.Game2.Simulation.GameSystems.GridPrefabs;
-using Keen.Game2.Simulation.GameSystems.UndoRedo;
-using Keen.Game2.Simulation.GameSystems.UndoRedo.UndoableActions;
+using Keen.Game2.Simulation.Utils;
 using Keen.Game2.Simulation.WorldObjects.CubeBlocks;
 using Keen.Game2.Simulation.WorldObjects.CubeBlocks.MechanicalBlocks;
 using Keen.Game2.Simulation.WorldObjects.CubeGrids;
@@ -24,6 +23,7 @@ using Keen.VRage.DCS.ObjectBuilders;
 using Keen.VRage.Library.Collections.Readers;
 using Keen.VRage.Library.Mathematics;
 using Keen.VRage.Multiplayer;
+using Keen.VRage.Multiplayer.NetworkStories;
 
 namespace SE2Shipyard;
 
@@ -87,7 +87,7 @@ internal static class Builder
 
 	private static readonly object DeleteLock = new object();
 
-	private static HashSet<Vector3I> _exactDeleteKeys;
+	private static HashSet<Vector3I> _holdKeys;
 
 	private static readonly HashSet<CubeGridComponent> HeldServerGrids = new HashSet<CubeGridComponent>();
 
@@ -933,19 +933,18 @@ internal static class Builder
 			return;
 		}
 		HashSet<Vector3I> hashSet = new HashSet<Vector3I>(blocks.Select((CubeBlockComponent b) => b.AABB.Min));
-		List<BoundingBoxI> volumes = hashSet.Select((Vector3I k) => new BoundingBoxI(k, k)).ToList();
 		lock (DeleteLock)
 		{
-			_exactDeleteKeys = hashSet;
+			_holdKeys = hashSet;
 		}
 		SetBusy(on: true);
 		Hover = null;
 		Log.Info($"Module '{m.Name}' {why}: deleting {blocks.Count} blocks from '{m.GridName}'");
-		DeleteAsync(m.Grid, volumes).ContinueWith((Task<int> t) =>
+		DeleteAsync(blocks).ContinueWith((Task<int> t) =>
 		{
 			lock (DeleteLock)
 			{
-				_exactDeleteKeys = null;
+				_holdKeys = null;
 			}
 			int deleted = (t.IsCompletedSuccessfully ? t.Result : 0);
 			if (t.Exception != null)
@@ -979,11 +978,18 @@ internal static class Builder
 		});
 	}
 
-	private static async Task<int> DeleteAsync(CubeGridComponent grid, List<BoundingBoxI> volumes)
+	// One hand-delete per block, so the host deletes exactly these blocks and runs its own checks (distance, game mode,
+	// CanRemoveBlocks, server plugins) on each. A volume delete would let the host delete whatever it finds in the volumes.
+	private static async Task<int> DeleteAsync(List<CubeBlockComponent> blocks)
 	{
-		BlockPlacerNetworkStories.DeletionResult? deletionResult = await BlockPlacerNetworkStories.DeleteBlocksInVolume(grid.Entity, volumes);
-		Log.Info($"Deleted {deletionResult?.BlocksDeleted ?? 0}/{volumes.Count} blocks");
-		return deletionResult?.BlocksDeleted ?? 0;
+		List<NetworkStory<BlockPlacerNetworkStories.DeletionResult?>> stories = blocks.Select((CubeBlockComponent b) => BlockPlacerNetworkStories.DeleteCubeBlock(b)).ToList();
+		int deleted = 0;
+		foreach (NetworkStory<BlockPlacerNetworkStories.DeletionResult?> story in stories)
+		{
+			deleted += (await story)?.BlocksDeleted ?? 0;
+		}
+		Log.Info($"Deleted {deleted}/{blocks.Count} blocks");
+		return deleted;
 	}
 
 	private static void SetBusy(bool on)
@@ -992,57 +998,21 @@ internal static class Builder
 		_busyFrame = SnapSystem.Frame;
 	}
 
-	public static bool ServerDelete(ReplicationEventContext context, Entity targetEntity, ref BlockPlacerNetworkStories.DeletionResult? result)
+	// Runs on this machine's server half (single player or hosting) before the game's own checks; it only keeps the grid
+	// from splitting when the local player removes one of their own module's blocks, never deletes anything itself.
+	public static void HoldBeforeDelete(ReplicationEventContext context, BlockPlacementTarget target)
 	{
-		HashSet<Vector3I> keys;
-		lock (DeleteLock)
+		if (!(target is CubeBlockPlacementTarget cubeBlockPlacementTarget) || SnapSystem.Players == null)
 		{
-			keys = _exactDeleteKeys;
-			_exactDeleteKeys = null;
-		}
-		if (keys == null)
-		{
-			return true;
-		}
-		CubeGridComponent cubeGridComponent = targetEntity?.TryGet<CubeGridComponent>();
-		if (cubeGridComponent == null)
-		{
-			return true;
+			return;
 		}
 		lock (DeleteLock)
 		{
-			HeldServerGrids.Add(cubeGridComponent);
-		}
-		List<Entity> list = new List<Entity>();
-		cubeGridComponent.VisitAllBlocksWithComponent((CubeBlockComponent b) =>
-		{
-			if (!b.Generated && keys.Contains(b.AABB.Min))
+			if (_holdKeys != null && _holdKeys.Contains(cubeBlockPlacementTarget.Block.AABB.Min) && context.GetIdentity().Equals(SnapSystem.Players.LocalPlayerIdentity))
 			{
-				list.Add(b.Entity);
-			}
-		}, includeSubgrids: false);
-		if (list.Count > 0)
-		{
-			UndoServerSessionComponent undoServerSessionComponent = context.Session.Get<UndoServerSessionComponent>();
-			if (cubeGridComponent.Entity.Get<HierarchyComponent>().Children.Count == list.Count)
-			{
-				undoServerSessionComponent.AddAction(new RemoveGridAction(cubeGridComponent.Entity), context.ClientId);
-			}
-			else
-			{
-				undoServerSessionComponent.AddAction(new RemoveBlocksAction(cubeGridComponent.Entity, list), context.ClientId);
-			}
-			foreach (Entity item in list)
-			{
-				cubeGridComponent.RemoveBlock(item.Get<CubeBlockComponent>());
+				HeldServerGrids.Add(cubeBlockPlacementTarget.Block.Grid);
 			}
 		}
-		Log.Info($"Server: removed {list.Count}/{keys.Count} module blocks; grid held together");
-		result = new BlockPlacerNetworkStories.DeletionResult
-		{
-			BlocksDeleted = list.Count
-		};
-		return false;
 	}
 
 	public static bool AllowSplit(CubeGridComponent serverGrid, int groups)
