@@ -241,6 +241,8 @@ internal static class Hooks
 		return !Shipyard.Active;
 	}
 
+	// Runs before other plugins' toolbar prefixes (Block Groups) so the orbit camera keeps the mouse wheel.
+	[HarmonyPriority(Priority.First)]
 	public static bool ToolbarSelectPrefix()
 	{
 		if (Shipyard.Active)
